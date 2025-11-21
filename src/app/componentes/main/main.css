@@ -1,16 +1,185 @@
-/* Mantém todo seu CSS anterior */
-.firebase-step {
-  background: #FFF3E0;
-  border-left: 4px solid #FF8C00;
-  padding: 15px;
-  border-radius: 6px;
-  margin: 10px 0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.firebase-warning {
-  background: #FFEBEE;
-  border-left: 4px solid #F44336;
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+  color: #1a1a1a;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+header {
+  background: linear-gradient(135deg, #ff8c00 0%, #ff9500 100%);
+  color: white;
+  padding: 60px 40px;
+  text-align: center;
+  border-bottom: 4px solid #1a1a1a;
+}
+
+header h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+header p {
+  font-size: 24px;
+  font-weight: 300;
+}
+
+.content {
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section h2 {
+  color: #ff8c00;
+  font-size: 28px;
+  border-bottom: 3px solid #ff8c00;
+  padding-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.section h3 {
+  color: #1a1a1a;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.section p, .section li {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #333;
+  margin-left: 20px;
+}
+
+ul {
+  list-style: none;
+  margin-left: 0;
+}
+
+li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #ff8c00;
+  font-weight: bold;
+}
+
+.code-block {
+  background: #2a2a2a;
+  color: #ff8c00;
+  padding: 15px;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-x: auto;
+  margin: 10px 0;
+  border-left: 4px solid #ff8c00;
+}
+
+.benefit-box {
+  background: #e8f5e9;
+  border-left: 4px solid #ff8c00;
   padding: 15px;
   border-radius: 6px;
   margin: 10px 0;
+  font-size: 14px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.card {
+  background: #f5f5f5;
+  border: 2px solid #ff8c00;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.card .icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.card strong {
+  display: block;
+  color: #ff8c00;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+footer {
+  background: #1a1a1a;
+  color: white;
+  padding: 30px 40px;
+  text-align: center;
+  font-size: 16px;
+  border-top: 4px solid #ff8c00;
+}
+
+footer strong {
+  color: #ff8c00;
+  font-size: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 30px 20px;
+  }
+
+  header {
+    padding: 40px 20px;
+  }
+
+  header h1 {
+    font-size: 32px;
+  }
+
+  header p {
+    font-size: 18px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
 }
