@@ -1,0 +1,16 @@
+/* Mantém todo seu CSS anterior */
+.firebase-step {
+  background: #FFF3E0;
+  border-left: 4px solid #FF8C00;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.firebase-warning {
+  background: #FFEBEE;
+  border-left: 4px solid #F44336;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 10px 0;
+}
